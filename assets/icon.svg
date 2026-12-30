@@ -1,0 +1,22 @@
+<svg width="1024" height="1024" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="kLogoBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="52%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="kLogoGlow" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef9c3" />
+      <stop offset="50%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#kLogoBg)" />
+  <rect x="3.75" y="3.75" width="56.5" height="56.5" rx="14.25" stroke="white" stroke-opacity="0.32" stroke-width="1.5" />
+  <path d="M16 26C16 17.1634 23.1634 10 32 10C40.8366 10 48 17.1634 48 26V48C48 50.2091 46.2091 52 44 52H20C17.7909 52 16 50.2091 16 48V26Z" fill="white" fill-opacity="0.18" />
+  <path d="M33.5 14C39.8513 14.5 44.5 19.6 44.5 26V31.5H33.5V14Z" fill="url(#kLogoGlow)" />
+  <path d="M19.5 26C19.5 19.6 24.1487 14.5 30.5 14V31.5H19.5V26Z" fill="#e0f2fe" fill-opacity="0.95" />
+  <rect x="19.5" y="34.5" width="11" height="13.5" rx="3" fill="#bae6fd" fill-opacity="0.9" />
+  <rect x="33.5" y="34.5" width="11" height="13.5" rx="3" fill="#f8fafc" fill-opacity="0.92" />
+  <circle cx="39.5" cy="22.5" r="2.5" fill="white" fill-opacity="0.88" />
+</svg>

@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+
+# Local standalone packaged artifacts (attach to GitHub Releases instead)
+KHIDKI OS.app/
+KHIDKI OS.dmg
+*.dmg.blockmap
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor / env
+.vscode/
+.idea/
+.env
+.env.local

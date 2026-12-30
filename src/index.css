@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family:
+      'Segoe UI Variable Text',
+      'Segoe UI Variable',
+      'Segoe UI',
+      Inter,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Windows 11 thin rounded scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 130, 145, 0.38);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 130, 145, 0.6);
+}
+
+/* Authentic Windows 11 Mica surface */
+.mica-surface {
+  background: rgba(243, 243, 243, 0.86);
+  backdrop-filter: blur(40px) saturate(160%);
+  -webkit-backdrop-filter: blur(40px) saturate(160%);
+}
+
+.dark .mica-surface {
+  background: rgba(32, 32, 32, 0.86);
+  backdrop-filter: blur(40px) saturate(160%);
+  -webkit-backdrop-filter: blur(40px) saturate(160%);
+}
+
+/* Authentic Windows 11 Acrylic Taskbar */
+.acrylic-taskbar {
+  background: rgba(243, 243, 243, 0.82);
+  backdrop-filter: blur(36px) saturate(180%);
+  -webkit-backdrop-filter: blur(36px) saturate(180%);
+}
+
+.dark .acrylic-taskbar {
+  background: rgba(28, 28, 28, 0.8);
+  backdrop-filter: blur(36px) saturate(180%);
+  -webkit-backdrop-filter: blur(36px) saturate(180%);
+}
+
+/* Authentic Windows 11 floating flyouts (Start, Quick Settings, Notifications) */
+.win11-flyout {
+  background: rgba(242, 244, 248, 0.88);
+  backdrop-filter: blur(48px) saturate(180%);
+  -webkit-backdrop-filter: blur(48px) saturate(180%);
+  box-shadow:
+    0 24px 56px rgba(0, 0, 0, 0.24),
+    0 4px 14px rgba(0, 0, 0, 0.12),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+}
+
+.dark .win11-flyout {
+  background: rgba(32, 32, 32, 0.86);
+  backdrop-filter: blur(48px) saturate(180%);
+  -webkit-backdrop-filter: blur(48px) saturate(180%);
+  box-shadow:
+    0 24px 56px rgba(0, 0, 0, 0.52),
+    0 4px 14px rgba(0, 0, 0, 0.32),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.desktop-icon-shadow {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 0 6px rgba(0, 0, 0, 0.55);
+}
+
+.snap-ghost {
+  background: rgba(0, 120, 212, 0.18);
+  border: 1px solid rgba(96, 165, 250, 0.72);
+  backdrop-filter: blur(12px);
+}
+
+/* Classic Windows 11 spinning dot ring for boot screen */
+@keyframes winSpinnerRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.win11-spinner {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  animation: winSpinnerRotate 2.4s cubic-bezier(0.45, 0.15, 0.55, 0.85) infinite;
+}
+
+.win11-spinner span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4.5px;
+  height: 4.5px;
+  margin-left: -2.25px;
+  margin-top: -2.25px;
+  border-radius: 999px;
+  background: #ffffff;
+}
